@@ -1,11 +1,6 @@
-Have to enable 
-```
-ip flow ingress
-``` on inbound interface (newer versions)
+Have to enable: ```ip flow ingress``` on inbound interface (newer versions)
 
-older versions 
-```ip route-cache flow```
-also ```ip flow timeout 5``` when exporting flows
+older versions: ```ip route-cache flow``` also ```ip flow timeout 5``` when exporting flows
 
 ```
 show ip cache flow (detail)
