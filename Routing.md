@@ -1,6 +1,6 @@
 [[CurrentTraffic]]
 
-ShowIfWeFragment
+[[ShowIfWeFragment]]
 
 ShowIfIndex
 
