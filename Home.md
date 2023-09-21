@@ -14,4 +14,4 @@ SystemsInfo
 
 [[Applications]]
 
-[[LifeInNRW]]
+[[LifeInCologne]]
